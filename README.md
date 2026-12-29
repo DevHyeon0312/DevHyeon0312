@@ -22,4 +22,4 @@ Android 네이티브와 Flutter로 7년 이상 모바일 서비스를 개발하�
 - **Backend** · Python, FastAPI, PostgreSQL, GCP
 - **Delivery** · GitHub Actions, fastlane, Firebase Crashlytics
 
-[기술 블로그](https://devhyeon0312.tistory.com/) · [Flutter MVVM 예제](https://github.com/DevHyeon0312/my_accrypt)
+[Flutter MVVM 예제](https://github.com/DevHyeon0312/my_accrypt)
